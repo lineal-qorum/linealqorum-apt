@@ -20,15 +20,15 @@ mkdir -p "$REPO_DIR/dists/stable/main/binary-all"
 mkdir -p "$REPO_DIR/dists/stable/main/binary-amd64"
 
 # Copiar el paquete compilado si viene de lineal-qorum-cli
-if [ -f "$REPO_DIR/../lineal-qorum-cli/linealqorum_1.0.0_all.deb" ]; then
-    cp "$REPO_DIR/../lineal-qorum-cli/linealqorum_1.0.0_all.deb" "$REPO_DIR/pool/main/"
+if compgen -G "$REPO_DIR/../lineal-qorum-cli/linealqorum_*.deb" > /dev/null; then
+    cp "$REPO_DIR/../lineal-qorum-cli"/linealqorum_*.deb "$REPO_DIR/pool/main/"
 fi
 
 echo "=== 3. Escaneando paquetes y generando índices Packages ==="
 cd "$REPO_DIR"
 
-# Generar Packages y Packages.gz para binary-all
-dpkg-scanpackages --arch all pool/main /dev/null > dists/stable/main/binary-all/Packages
+# Generar Packages y Packages.gz para binary-all (usando -m para soporte multiversión)
+dpkg-scanpackages -m --arch all pool/main /dev/null > dists/stable/main/binary-all/Packages
 gzip -9c dists/stable/main/binary-all/Packages > dists/stable/main/binary-all/Packages.gz
 
 # Duplicar índice para binary-amd64
