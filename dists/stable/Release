@@ -1,0 +1,32 @@
+Architectures: all amd64
+Codename: stable
+Components: main
+Date: Thu, 26 Nov 2026 20:48:54 +0000
+Description: Repositorio oficial de paquetes Debian/Ubuntu para Lineal Qorum
+Label: Lineal Qorum APT Repository
+Origin: Lineal Qorum
+Suite: stable
+MD5Sum:
+ 833aad36664f11028afd62c7c95232d0              244 Release
+ 75f66a4075bca938b6d6d05233038358              571 main/binary-all/Packages
+ 5afea902b86989c8f24ccec60150a76a              418 main/binary-all/Packages.gz
+ 75f66a4075bca938b6d6d05233038358              571 main/binary-amd64/Packages
+ 5afea902b86989c8f24ccec60150a76a              418 main/binary-amd64/Packages.gz
+SHA1:
+ b6182b2cb7fd791544b6e70e955f4b7479ce21c0              244 Release
+ 6b07d74354b0d3731bbcef4edbb8d6a39646f907              571 main/binary-all/Packages
+ 9bb978d0b7847c1abc89ac3347409bf07bbd6326              418 main/binary-all/Packages.gz
+ 6b07d74354b0d3731bbcef4edbb8d6a39646f907              571 main/binary-amd64/Packages
+ 9bb978d0b7847c1abc89ac3347409bf07bbd6326              418 main/binary-amd64/Packages.gz
+SHA256:
+ 60e9408ee942b05cf856104db2e63c8641720c1324afd274cd0b63069062c958              244 Release
+ d4ff03e39d0071b2af4629ab83f1217372caa6e9fb5c88a2fa1172ffb545749b              571 main/binary-all/Packages
+ ad4df8213cf4172b3bc9a6ba297176a5761138382ba7efa8c58a5c81d5ee0ae9              418 main/binary-all/Packages.gz
+ d4ff03e39d0071b2af4629ab83f1217372caa6e9fb5c88a2fa1172ffb545749b              571 main/binary-amd64/Packages
+ ad4df8213cf4172b3bc9a6ba297176a5761138382ba7efa8c58a5c81d5ee0ae9              418 main/binary-amd64/Packages.gz
+SHA512:
+ f26be08619ac8ed653a87a862e542f909ee88f255cbfba5e79414f536beabbf46d70af8c27bde0d28c583f5e12821ba33d5491022d6874fb53e06da35abef738              244 Release
+ 3de9833bb97fbfee82c9f1ffe6db7ba76d0ed34494bf4a2ffd10973fd142a1a4524144622eff2fc8982092cfefd20cb70ce853450e9193ba82938d411f4f3ce7              571 main/binary-all/Packages
+ f05936c8aa152f5f372aff37a050f25c5dd21d9c1ec9a828ea7a06b94a7dfc8c9ea3b8f9f0c6d40e6fedabb94648f0b9943d6baeb1c639d7c4fd342186036ce4              418 main/binary-all/Packages.gz
+ 3de9833bb97fbfee82c9f1ffe6db7ba76d0ed34494bf4a2ffd10973fd142a1a4524144622eff2fc8982092cfefd20cb70ce853450e9193ba82938d411f4f3ce7              571 main/binary-amd64/Packages
+ f05936c8aa152f5f372aff37a050f25c5dd21d9c1ec9a828ea7a06b94a7dfc8c9ea3b8f9f0c6d40e6fedabb94648f0b9943d6baeb1c639d7c4fd342186036ce4              418 main/binary-amd64/Packages.gz

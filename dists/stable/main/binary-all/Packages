@@ -1,0 +1,16 @@
+Package: linealqorum
+Version: 1.0.0
+Architecture: all
+Maintainer: Lineal Qorum <dev@linealqorum.com>
+Depends: bash, curl, git, ca-certificates
+Filename: pool/main/linealqorum_1.0.0_all.deb
+Size: 2664
+MD5sum: b59d340e95530e47e47d2126c91e3963
+SHA1: 90a2827487775478ac46a13f5285340a0dafd74f
+SHA256: 767aef8cf8e1f402c50baf1abad4409b20f69e891293cbabafddcbb971e65b7e
+Section: utils
+Priority: optional
+Description: Lineal Qorum Node & Genesis Management CLI
+ Command line interface for deploying and managing Lineal Qorum nodes,
+ genesis institutions, and blockchain services.
+
