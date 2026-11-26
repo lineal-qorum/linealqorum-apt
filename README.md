@@ -14,7 +14,7 @@ curl -fsSL https://HolaEduardo.github.io/linealqorum-apt/public.key \
 
 ### 2. Agregar el repositorio a las fuentes de APT
 ```bash
-echo "deb [signed-by=/usr/share/keyrings/linealqorum.gpg] https://HolaEduardo.github.io/linealqorum-apt stable main" \
+echo "deb [signed-by=/usr/share/keyrings/linealqorum.gpg] https://lineal-qorum.github.io/linealqorum-apt stable main" \
   | sudo tee /etc/apt/sources.list.d/linealqorum.list
 ```
 
