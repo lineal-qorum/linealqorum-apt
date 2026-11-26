@@ -8,7 +8,7 @@ Repositorio oficial APT (Debian / Ubuntu) para **Lineal Qorum**.
 
 ### 1. Descargar e instalar la clave pública GPG
 ```bash
-curl -fsSL https://HolaEduardo.github.io/linealqorum-apt/public.key \
+curl -fsSL https://lineal-qorum.github.io/linealqorum-apt/public.key \
   | sudo gpg --dearmor -o /usr/share/keyrings/linealqorum.gpg
 ```
 
